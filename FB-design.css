@@ -1,0 +1,28 @@
+h1 {
+    color: white;
+    background-color: #2c6bd1; 
+    padding:8px;
+    font-weight:bold;
+    font-size:50px;
+    font-family:'Helvetica', Arial, sans-serif
+}
+
+label{
+    margin-left: 50px;
+    font-weight:bold;
+    font-family:'Courier New', Courier, monospace;
+    font-size:22px;
+
+}
+input {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:bold;
+}
+
+option {
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+body {
+    background-color: #d8dce3;
+}
